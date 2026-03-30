@@ -24,6 +24,8 @@ The goal is to build a simple language model for French dialogue data and compar
 - the difference between `RNN`, `LSTM`, and `GRU` models
 - how to evaluate model loss, accuracy, and perplexity
 
+Based on the notebook experiments, `LSTM` is often the best choice for French next-word prediction because it preserves long-term context better than a plain `RNN` while remaining efficient to train.
+
 ## How to use
 
 1. Open `assignment_22268.ipynb` in Jupyter Notebook or JupyterLab.
