@@ -1,5 +1,7 @@
 # French Next-Word Prediction with DiaBLa Dataset
 
+A French dialogue next-word prediction project using PyTorch and the DiaBLa dataset. The notebook compares RNN, LSTM, and GRU architectures and shows how to prepare French text data for sequence modeling.
+
 This repository contains an NLP assignment built around the DiaBLa dataset, focusing on French dialogue text. The work demonstrates data cleaning, vocabulary construction, PyTorch dataset preparation, and training of autoregressive next-word prediction models.
 
 ## What is included
@@ -38,16 +40,17 @@ Based on the notebook experiments, `LSTM` is often the best choice for French ne
 
 ## Recommended repository setup
 
-To push this work to GitHub:
+The repository is already pushed to GitHub at:
+
+`https://github.com/rudrab06/french_NLP_model`
+
+If you need to recreate or sync locally, use:
 
 ```bash
-cd C:\D_drive\NLP
-git init
+cd C:\D_Drive\NLP
 git add .
-git commit -m "Initial commit: add DiaBLa next-word prediction project"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<new-repo-name>.git
-git push -u origin main
+git commit -m "Update README and project description"
+git push
 ```
 
 ## Notes
